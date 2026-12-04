@@ -14579,6 +14579,7 @@ Date,Country,Exchange rate
 2026-11-18,Australia,1.4894
 2026-11-19,Australia,1.4988
 2026-11-20,Australia,1.5063
+2026-11-23,Australia,1.5103
 1995-01-02,Brazil,0.8440
 1995-01-03,Brazil,0.8450
 1995-01-04,Brazil,0.8450
@@ -22899,6 +22900,7 @@ Date,Country,Exchange rate
 2026-11-18,Brazil,5.8253
 2026-11-19,Brazil,5.9098
 2026-11-20,Brazil,5.9488
+2026-11-23,Brazil,5.9847
 1971-01-04,Canada,1.0109
 1971-01-05,Canada,1.0102
 1971-01-06,Canada,1.0106
@@ -37479,6 +37481,7 @@ Date,Country,Exchange rate
 2026-11-18,Canada,1.4334
 2026-11-19,Canada,1.4312
 2026-11-20,Canada,1.4323
+2026-11-23,Canada,1.4367
 1981-01-02,China,1.5341
 1981-01-05,China,1.5418
 1981-01-06,China,1.5264
@@ -49450,6 +49453,7 @@ Date,Country,Exchange rate
 2026-11-18,China,6.6676
 2026-11-19,China,6.6665
 2026-11-20,China,6.6770
+2026-11-23,China,6.6643
 1971-01-04,Denmark,7.4850
 1971-01-05,Denmark,7.4872
 1971-01-06,Denmark,7.4839
@@ -64030,6 +64034,7 @@ Date,Country,Exchange rate
 2026-11-18,Denmark,6.8141
 2026-11-19,Denmark,6.8064
 2026-11-20,Denmark,6.8066
+2026-11-23,Denmark,6.8643
 1999-01-04,Euro,0.8466
 1999-01-05,Euro,0.8503
 1999-01-06,Euro,0.8594
@@ -71305,6 +71310,7 @@ Date,Country,Exchange rate
 2026-11-18,Euro,0.9117
 2026-11-19,Euro,0.9107
 2026-11-20,Euro,0.9107
+2026-11-23,Euro,0.9179
 1981-01-02,Hong Kong,5.1350
 1981-01-05,Hong Kong,5.1270
 1981-01-06,Hong Kong,5.1300
@@ -83276,6 +83282,7 @@ Date,Country,Exchange rate
 2026-11-18,Hong Kong,7.8459
 2026-11-19,Hong Kong,7.8441
 2026-11-20,Hong Kong,7.8370
+2026-11-23,Hong Kong,7.8422
 1973-01-02,India,8.0200
 1973-01-03,India,8.0200
 1973-01-04,India,8.0000
@@ -97335,6 +97342,7 @@ Date,Country,Exchange rate
 2026-11-18,India,93.4700
 2026-11-19,India,93.2900
 2026-11-20,India,92.6700
+2026-11-23,India,92.9100
 1971-01-04,Japan,357.73
 1971-01-05,Japan,357.81
 1971-01-06,Japan,357.86
@@ -111915,6 +111923,7 @@ Date,Country,Exchange rate
 2026-11-18,Japan,159.25
 2026-11-19,Japan,159.76
 2026-11-20,Japan,158.76
+2026-11-23,Japan,159.28
 1971-01-04,Malaysia,3.0867
 1971-01-05,Malaysia,3.0861
 1971-01-06,Malaysia,3.0845
@@ -126495,6 +126504,7 @@ Date,Country,Exchange rate
 2026-11-18,Malaysia,4.1114
 2026-11-19,Malaysia,4.1099
 2026-11-20,Malaysia,4.1100
+2026-11-23,Malaysia,4.1200
 1993-11-08,Mexico,3.1520
 1993-11-09,Mexico,3.2400
 1993-11-10,Mexico,3.2400
@@ -135115,6 +135125,7 @@ Date,Country,Exchange rate
 2026-11-18,Mexico,18.6850
 2026-11-19,Mexico,19.0210
 2026-11-20,Mexico,19.0380
+2026-11-23,Mexico,19.1550
 1971-01-04,New Zealand,0.8978
 1971-01-05,New Zealand,0.8974
 1971-01-06,New Zealand,0.8968
@@ -149695,6 +149706,7 @@ Date,Country,Exchange rate
 2026-11-18,New Zealand,1.8218
 2026-11-19,New Zealand,1.8175
 2026-11-20,New Zealand,1.8228
+2026-11-23,New Zealand,1.8382
 1971-01-04,Norway,7.1359
 1971-01-05,Norway,7.1422
 1971-01-06,Norway,7.1367
@@ -164275,6 +164287,7 @@ Date,Country,Exchange rate
 2026-11-18,Norway,9.7145
 2026-11-19,Norway,9.7642
 2026-11-20,Norway,9.7648
+2026-11-23,Norway,9.8618
 1981-01-02,Singapore,2.0930
 1981-01-05,Singapore,2.0810
 1981-01-06,Singapore,2.0800
@@ -176246,6 +176259,7 @@ Date,Country,Exchange rate
 2026-11-18,Singapore,1.2896
 2026-11-19,Singapore,1.2916
 2026-11-20,Singapore,1.2893
+2026-11-23,Singapore,1.2920
 1980-01-02,South Africa,0.8271
 1980-01-03,South Africa,0.8271
 1980-01-04,South Africa,0.8268
@@ -188479,6 +188493,7 @@ Date,Country,Exchange rate
 2026-11-18,South Africa,17.2400
 2026-11-19,South Africa,17.4600
 2026-11-20,South Africa,17.4750
+2026-11-23,South Africa,17.4175
 1981-04-13,South Korea,675.40
 1981-04-14,South Korea,676.70
 1981-04-15,South Korea,676.70
@@ -200379,6 +200394,7 @@ Date,Country,Exchange rate
 2026-11-18,South Korea,1332.32
 2026-11-19,South Korea,1332.44
 2026-11-20,South Korea,1342.41
+2026-11-23,South Korea,1343.12
 1971-01-04,Sweden,5.1643
 1971-01-05,Sweden,5.1628
 1971-01-06,Sweden,5.1614
@@ -214959,6 +214975,7 @@ Date,Country,Exchange rate
 2026-11-18,Sweden,10.1772
 2026-11-19,Sweden,10.1880
 2026-11-20,Sweden,10.2114
+2026-11-23,Sweden,10.2961
 1971-01-04,Switzerland,4.3180
 1971-01-05,Switzerland,4.3117
 1971-01-06,Switzerland,4.3113
@@ -229539,6 +229556,7 @@ Date,Country,Exchange rate
 2026-11-18,Switzerland,0.8430
 2026-11-19,Switzerland,0.8427
 2026-11-20,Switzerland,0.8394
+2026-11-23,Switzerland,0.8426
 1983-10-03,Taiwan,39.4200
 1983-10-04,Taiwan,39.4200
 1983-10-05,Taiwan,39.4200
@@ -240794,6 +240812,7 @@ Date,Country,Exchange rate
 2026-11-18,Taiwan,32.9500
 2026-11-19,Taiwan,32.9200
 2026-11-20,Taiwan,32.9700
+2026-11-23,Taiwan,32.8700
 1981-01-02,Thailand,20.6611
 1981-01-05,Thailand,20.6611
 1981-01-06,Thailand,20.6611
@@ -252765,6 +252784,7 @@ Date,Country,Exchange rate
 2026-11-18,Thailand,33.9700
 2026-11-19,Thailand,33.9500
 2026-11-20,Thailand,33.9300
+2026-11-23,Thailand,33.9600
 1971-01-04,United Kingdom,0.4177
 1971-01-05,United Kingdom,0.4176
 1971-01-06,United Kingdom,0.4172
@@ -267345,6 +267365,7 @@ Date,Country,Exchange rate
 2026-11-18,United Kingdom,0.7604
 2026-11-19,United Kingdom,0.7625
 2026-11-20,United Kingdom,0.7631
+2026-11-23,United Kingdom,0.7679
 2000-01-03,Venezuela,0.6498
 2000-01-04,Venezuela,0.6502
 2000-01-05,Venezuela,0.6515
@@ -274360,3 +274381,4 @@ Date,Country,Exchange rate
 2026-11-18,Venezuela,914.3561
 2026-11-19,Venezuela,915.4807
 2026-11-20,Venezuela,916.4693
+2026-11-23,Venezuela,916.4693
