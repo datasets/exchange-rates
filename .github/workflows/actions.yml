@@ -33,6 +33,8 @@ jobs:
         working-directory: scripts
         run: python main.py
 
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+
       - name: Commit and push changes
         run: |
           git config --global user.email "actions@users.noreply.github.com"
