@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
   "bytes": 7363680,
   "count_of_rows": 245082,
   "hash": "f044d7d67f71d60939a86229afca2c71",
