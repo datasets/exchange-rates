@@ -1,20 +1,20 @@
 {
-  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
-  "bytes": 7363680,
-  "count_of_rows": 245082,
-  "hash": "f044d7d67f71d60939a86229afca2c71",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "daily",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "homepage": "https://fred.stlouisfed.org",
   "licenses": [
     {
-      "id": "odc-pddl",
-      "name": "public_domain_dedication_and_license",
-      "url": "http://opendatacommons.org/licenses/pddl/1.0/",
-      "version": "1.0"
+      "name": "PDDL-1.0",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/",
+      "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
-  "name": "us-euro-foreign-exchange-rate",
+  "name": "exchange-rates",
   "profile": "data-package",
-  "readme": "Foreign exchange rates from US Federal Reserve in daily, monthly and yearly basis.\n\n## Data\n\nData is gathered from [https://fred.stlouisfed.org](https://fred.stlouisfed.org).\nMost of the countries have rates for days, months and years, but some only have for months. \nSome countries have inverted values. Most are compared to USD, and some are USD compared to them.\n\nFollowing country currencies have `USD/currency` ratio:\n\n* Austalia\n* Euro\n* Ireland\n* New Zealand\n* United Kingdom\n\nThe rest of countries have `currency/USD` ratio.\n\nIn this dataset, there are 3 granularities available:\n\n* daily\n* monthly\n* yearly\n\nThe data has following fields:\n\n* Date - date in ISO format\n* Country - name of a country\n* Value - currency rate\n\n## Preparation\n\nRun python script:\n```\nscripts/main.py\n```\n\n## License\n\nLicensed under the [Public Domain Dedication and License][pddl] (assuming\neither no rights or public domain license in source data).\n\n[pddl]: http://opendatacommons.org/licenses/pddl/1.0/",
+  "readme": "Daily, monthly and annual foreign exchange rates from the Federal Reserve via FRED, expressed as local currency units per US dollar. The files cover multiple current and discontinued currencies, with history from 1971; coverage varies by currency.\n\n## Data\n\n- `data/daily.csv`: daily observations.\n- `data/monthly.csv`: monthly observations.\n- `data/annual.csv`: annual observations.\n\nEach file has `Date`, `Country` and `Exchange rate` columns. `Country` is the source label for the currency area, including `Euro`. Blank rates are missing observations, not zero.\n\nAll output rates use the same direction: **local currency units per US dollar**. The updater takes reciprocals of the FRED series for Australia, Euro, Ireland, New Zealand and United Kingdom, rounding these to four decimal places. Other series retain the source direction. For these five currencies, monthly and annual values are reciprocals of the source period averages; they are not averages of the inverted daily observations.\n\nThe chart shows euros per US dollar from the monthly file. A higher value means one US dollar buys more euros. Historical national currencies are retained as separate series; they should not be spliced into the euro series without accounting for the currency change.\n\n## Source and licence\n\nSource: [Federal Reserve Board, Foreign Exchange Rates (H.10)](https://www.federalreserve.gov/releases/h10/), downloaded through [FRED](https://fred.stlouisfed.org/categories/158). The source series identifiers are listed in `scripts/country_codes.py`.\n\nThe maintainers dedicate this package under the [Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/). Credit the Federal Reserve Board and FRED when reusing the data.\n\n## Preparation and upkeep\n\nUpdated daily by `.github/workflows/actions.yml`; the source release schedule determines when new observations appear. The shared DataPressr data gate runs before data is committed.\n\n```bash\npip install requests\npython scripts/main.py\n```\n",
   "resources": [
     {
       "dpp:streaming": true,
@@ -36,7 +36,7 @@
             "type": "string"
           },
           {
-            "description": "Foreign Exchange Rate to USD. Only AUD, IEP, NZD, GBP and EUR to USD.",
+            "description": "Local currency units per US dollar. Australia, Euro, Ireland, New Zealand and United Kingdom are reciprocals of the source series, rounded to four decimal places.",
             "format": "default",
             "name": "Exchange rate",
             "type": "number"
@@ -44,6 +44,10 @@
         ],
         "missingValues": [
           ""
+        ],
+        "primaryKey": [
+          "Date",
+          "Country"
         ]
       }
     },
@@ -67,7 +71,7 @@
             "type": "string"
           },
           {
-            "description": "Foreign Exchange Rate to USD. Only AUD, IEP, NZD, GBP and EUR to USD.",
+            "description": "Local currency units per US dollar. Australia, Euro, Ireland, New Zealand and United Kingdom are reciprocals of the source series, rounded to four decimal places.",
             "format": "default",
             "name": "Exchange rate",
             "type": "number"
@@ -75,6 +79,10 @@
         ],
         "missingValues": [
           ""
+        ],
+        "primaryKey": [
+          "Date",
+          "Country"
         ]
       }
     },
@@ -98,7 +106,7 @@
             "type": "string"
           },
           {
-            "description": "Foreign Exchange Rate to USD. Only AUD, IEP, NZD, GBP and EUR to USD.",
+            "description": "Local currency units per US dollar. Australia, Euro, Ireland, New Zealand and United Kingdom are reciprocals of the source series, rounded to four decimal places.",
             "format": "default",
             "name": "Exchange rate",
             "type": "number"
@@ -106,18 +114,80 @@
         ],
         "missingValues": [
           ""
+        ],
+        "primaryKey": [
+          "Date",
+          "Country"
         ]
       }
     }
   ],
   "sources": [
     {
+      "name": "Federal Reserve Board",
+      "title": "Foreign Exchange Rates (H.10)",
+      "path": "https://www.federalreserve.gov/releases/h10/"
+    },
+    {
       "name": "federal-reserve-bank-st-louis",
       "path": "https://fred.stlouisfed.org/categories/158",
       "title": "Federal Reserve Bank of St. Louis"
     }
   ],
-  "title": "USA / EUR Foreign Exchange Rate since 1999",
+  "title": "Foreign exchange rates against the US dollar",
   "version": "0.2.0",
-  "collection": "economic-data"
+  "collection": "economic-data",
+  "description": "Daily, monthly and annual exchange rates from the Federal Reserve via FRED, expressed as local currency units per US dollar. Includes current and discontinued currencies, with history from 1971.",
+  "status": "monitored",
+  "views": [
+    {
+      "name": "euro-monthly",
+      "title": "Euros per US dollar (monthly)",
+      "resources": [
+        "monthly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
+        "height": 280,
+        "transform": [
+          {
+            "filter": {
+              "field": "Country",
+              "equal": "Euro"
+            }
+          }
+        ],
+        "mark": "line",
+        "encoding": {
+          "x": {
+            "field": "Date",
+            "type": "temporal",
+            "title": "Month"
+          },
+          "y": {
+            "field": "Exchange rate",
+            "type": "quantitative",
+            "title": "EUR per USD",
+            "scale": {
+              "zero": false
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Date",
+              "type": "temporal",
+              "format": "%Y-%m"
+            },
+            {
+              "field": "Exchange rate",
+              "type": "quantitative",
+              "format": ".4f"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }

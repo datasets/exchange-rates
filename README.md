@@ -1,52 +1,28 @@
-<a className="gh-badge" href="https://datahub.io/core/exchange-rates"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
-
-Foreign exchange rates from US Federal Reserve in daily, monthly and yearly basis.
+Daily, monthly and annual foreign exchange rates from the Federal Reserve via FRED, expressed as local currency units per US dollar. The files cover multiple current and discontinued currencies, with history from 1971; coverage varies by currency.
 
 ## Data
 
-Data is gathered from [https://fred.stlouisfed.org](https://fred.stlouisfed.org).
-Most of the countries have rates for days, months and years, but some only have for months.
-Some countries have inverted values. Most are compared to USD, and some are USD compared to them.
+- `data/daily.csv`: daily observations.
+- `data/monthly.csv`: monthly observations.
+- `data/annual.csv`: annual observations.
 
-Following country currencies have `USD/currency` ratio:
+Each file has `Date`, `Country` and `Exchange rate` columns. `Country` is the source label for the currency area, including `Euro`. Blank rates are missing observations, not zero.
 
-* Austalia
-* Euro
-* Ireland
-* New Zealand
-* United Kingdom
+All output rates use the same direction: **local currency units per US dollar**. The updater takes reciprocals of the FRED series for Australia, Euro, Ireland, New Zealand and United Kingdom, rounding these to four decimal places. Other series retain the source direction. For these five currencies, monthly and annual values are reciprocals of the source period averages; they are not averages of the inverted daily observations.
 
-The rest of countries have `currency/USD` ratio.
+The chart shows euros per US dollar from the monthly file. A higher value means one US dollar buys more euros. Historical national currencies are retained as separate series; they should not be spliced into the euro series without accounting for the currency change.
 
-In this dataset, there are 3 granularities available:
+## Source and licence
 
-* daily
-* monthly
-* yearly
+Source: [Federal Reserve Board, Foreign Exchange Rates (H.10)](https://www.federalreserve.gov/releases/h10/), downloaded through [FRED](https://fred.stlouisfed.org/categories/158). The source series identifiers are listed in `scripts/country_codes.py`.
 
-The data has following fields:
+The maintainers dedicate this package under the [Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/). Credit the Federal Reserve Board and FRED when reusing the data.
 
-* Date - date in ISO format
-* Country - name of a country
-* Value - currency rate
+## Preparation and upkeep
 
-## Preparation
+Updated daily by `.github/workflows/actions.yml`; the source release schedule determines when new observations appear. The shared DataPressr data gate runs before data is committed.
 
-You will need Python 3.6 or greater and dataflows library to run the script
-
-To update the data run the process script locally:
-
+```bash
+pip install requests
+python scripts/main.py
 ```
-# Install dataflows
-pip install dataflows
-
-# Run the script
-python exchange_rates_flow.py
-```
-
-## License
-
-Licensed under the [Public Domain Dedication and License][pddl] (assuming
-either no rights or public domain license in source data).
-
-[pddl]: http://opendatacommons.org/licenses/pddl/1.0/
