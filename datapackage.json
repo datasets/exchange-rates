@@ -1,7 +1,7 @@
 {
   "upkeep": {
     "mode": "living",
-    "refresh": "daily",
+    "refresh": "weekly",
     "workflow": ".github/workflows/actions.yml"
   },
   "homepage": "https://fred.stlouisfed.org",
