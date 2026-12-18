@@ -1,4 +1,4 @@
-Daily, monthly and annual foreign exchange rates from the Federal Reserve via FRED, expressed as local currency units per US dollar. The files cover multiple current and discontinued currencies, with history from 1971; coverage varies by currency.
+A US dollar bought 0.90 euros in November 2026; since the euro began in 1999 the rate has ranged from 0.63 (2008) to 1.17 (2000). Daily, monthly and annual foreign exchange rates from the Federal Reserve via FRED, expressed as local currency units per US dollar. The files cover multiple current and discontinued currencies, with history from 1971; coverage varies by currency.
 
 ## Data
 
