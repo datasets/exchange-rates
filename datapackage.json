@@ -4,7 +4,7 @@
     "refresh": "weekly",
     "workflow": ".github/workflows/actions.yml"
   },
-  "homepage": "https://fred.stlouisfed.org",
+  "homepage": "https://www.federalreserve.gov/releases/h10/",
   "licenses": [
     {
       "name": "PDDL-1.0",
@@ -14,7 +14,7 @@
   ],
   "name": "exchange-rates",
   "profile": "data-package",
-  "readme": "Daily, monthly and annual foreign exchange rates from the Federal Reserve via FRED, expressed as local currency units per US dollar. The files cover multiple current and discontinued currencies, with history from 1971; coverage varies by currency.\n\n## Data\n\n- `data/daily.csv`: daily observations.\n- `data/monthly.csv`: monthly observations.\n- `data/annual.csv`: annual observations.\n\nEach file has `Date`, `Country` and `Exchange rate` columns. `Country` is the source label for the currency area, including `Euro`. Blank rates are missing observations, not zero.\n\nAll output rates use the same direction: **local currency units per US dollar**. The updater takes reciprocals of the FRED series for Australia, Euro, Ireland, New Zealand and United Kingdom, rounding these to four decimal places. Other series retain the source direction. For these five currencies, monthly and annual values are reciprocals of the source period averages; they are not averages of the inverted daily observations.\n\nThe chart shows euros per US dollar from the monthly file. A higher value means one US dollar buys more euros. Historical national currencies are retained as separate series; they should not be spliced into the euro series without accounting for the currency change.\n\n## Source and licence\n\nSource: [Federal Reserve Board, Foreign Exchange Rates (H.10)](https://www.federalreserve.gov/releases/h10/), downloaded through [FRED](https://fred.stlouisfed.org/categories/158). The source series identifiers are listed in `scripts/country_codes.py`.\n\nThe maintainers dedicate this package under the [Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/). Credit the Federal Reserve Board and FRED when reusing the data.\n\n## Preparation and upkeep\n\nUpdated daily by `.github/workflows/actions.yml`; the source release schedule determines when new observations appear. The shared DataPressr data gate runs before data is committed.\n\n```bash\npip install requests\npython scripts/main.py\n```\n",
+  "readme": "A US dollar bought 0.90 euros in November 2026; since the euro began in 1999 the rate has ranged from 0.63 (2008) to 1.17 (2000). Daily, monthly and annual foreign exchange rates from the Federal Reserve's H.10 release, expressed as local currency units per US dollar. The files cover multiple current and discontinued currencies, with history from 1971; coverage varies by currency.\n\n## Data\n\n- `data/daily.csv`: daily observations.\n- `data/monthly.csv`: monthly observations.\n- `data/annual.csv`: annual observations.\n\nEach file has `Date`, `Country` and `Exchange rate` columns. `Country` is the source label for the currency area, including `Euro`. Blank rates are missing observations, not zero.\n\nAll output rates use the same direction: **local currency units per US dollar**. The updater takes reciprocals of the source series for Australia, Euro, Ireland, New Zealand and United Kingdom, rounding these to four decimal places. Other series retain the source direction. For these five currencies, monthly and annual values are reciprocals of the source period averages; they are not averages of the inverted daily observations.\n\nThe chart shows euros per US dollar from the monthly file. A higher value means one US dollar buys more euros. Historical national currencies are retained as separate series; they should not be spliced into the euro series without accounting for the currency change.\n\n## Source and licence\n\nSource: [Federal Reserve Board, Foreign Exchange Rates (H.10)](https://www.federalreserve.gov/releases/h10/). Until December 2026 the series were downloaded through [FRED](https://fred.stlouisfed.org/categories/158), which now blocks scripted downloads; the updater now takes the whole H.10 release from the Fed's [Data Download Program](https://www.federalreserve.gov/datadownload/) and computes monthly and annual averages of the daily rates, as FRED does. Each run recomputes the last 31 days, the last three complete months and the last complete year and keeps older rows as published, so new monthly averages can differ from FRED's in the fourth decimal. FRED and H.10 series identifiers are in `scripts/country_codes.py`.\n\nThe maintainers dedicate this package under the [Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/). Credit the Federal Reserve Board when reusing the data.\n\n## Preparation and upkeep\n\nUpdated daily by `.github/workflows/actions.yml`; the source release schedule determines when new observations appear. The shared DataPressr data gate runs before data is committed.\n\n```bash\npip install requests\npython scripts/main.py\n```\n",
   "resources": [
     {
       "dpp:streaming": true,
@@ -125,13 +125,13 @@
   "sources": [
     {
       "name": "Federal Reserve Board",
-      "title": "Foreign Exchange Rates (H.10)",
-      "path": "https://www.federalreserve.gov/releases/h10/"
+      "title": "Foreign Exchange Rates (H.10), Data Download Program",
+      "path": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H10&filetype=zip"
     },
     {
       "name": "federal-reserve-bank-st-louis",
       "path": "https://fred.stlouisfed.org/categories/158",
-      "title": "Federal Reserve Bank of St. Louis"
+      "title": "Federal Reserve Bank of St. Louis, FRED (source of rows to December 2026)"
     }
   ],
   "title": "Foreign exchange rates against the US dollar",
