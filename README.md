@@ -10,7 +10,9 @@ Each file has `Date`, `Country` and `Exchange rate` columns. `Country` is the so
 
 All output rates use the same direction: **local currency units per US dollar**. The updater takes reciprocals of the source series for Australia, Euro, Ireland, New Zealand and United Kingdom, rounding these to four decimal places. Other series retain the source direction. For these five currencies, monthly and annual values are reciprocals of the source period averages; they are not averages of the inverted daily observations.
 
-The chart shows euros per US dollar from the monthly file. A higher value means one US dollar buys more euros. Historical national currencies are retained as separate series; they should not be spliced into the euro series without accounting for the currency change.
+The chart shows euros per US dollar from the monthly file. A higher value means one US dollar buys more euros. **Venezuela's figures change unit.** The country cut five zeros from the bolívar in August 2018 and six more in October 2021, so the rate falls from millions to single figures without the currency gaining value, and the 2018 and 2021 averages mix old and new bolívares. Do not compare across those dates.
+
+Historical national currencies are retained as separate series; they should not be spliced into the euro series without accounting for the currency change.
 
 ## Source and licence
 

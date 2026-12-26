@@ -137,7 +137,7 @@
   "title": "Foreign exchange rates against the US dollar",
   "version": "0.2.0",
   "collection": "economic-data",
-  "description": "A US dollar bought 0.90 euros in November 2026; since the euro began in 1999 the rate has ranged from 0.63 (2008) to 1.17 (2000). Daily, monthly and annual exchange rates for more than 30 currencies against the US dollar since 1971, from the Federal Reserve via FRED.",
+  "description": "A US dollar bought 0.90 euros in November 2026; since the euro began in 1999 the rate has ranged from 0.63 (2008) to 1.17 (2000). Daily, monthly and annual exchange rates for more than 30 currencies against the US dollar since 1971, from the Federal Reserve.",
   "status": "monitored",
   "views": [
     {
