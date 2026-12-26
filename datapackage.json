@@ -142,7 +142,7 @@
   "views": [
     {
       "name": "euro-monthly",
-      "title": "Since 1999 a US dollar has cost between 0.63 and 1.17 euros; today 0.90",
+      "title": "A US dollar bought 1.17 euros in October 2000, 0.63 in July 2008 and 0.90 in November 2026",
       "resources": [
         "monthly"
       ],
@@ -191,7 +191,7 @@
           ]
         }
       },
-      "description": "Monthly average euros per US dollar."
+      "description": "Euros per US dollar, monthly average, since the euro began in January 1999. A higher line means a stronger dollar."
     }
   ]
 }

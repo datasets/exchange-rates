@@ -1,5 +1,14 @@
 A US dollar bought 0.90 euros in November 2026; since the euro began in 1999 the rate has ranged from 0.63 (2008) to 1.17 (2000). Daily, monthly and annual foreign exchange rates from the Federal Reserve's H.10 release, expressed as local currency units per US dollar. The files cover multiple current and discontinued currencies, with history from 1971; coverage varies by currency.
 
+## What stands out
+
+- **The dollar gained 5% on the euro in the year to November 2026**, 5% on the Indian rupee and 2% on the Japanese yen. It lost 6% against the Chinese yuan.
+- **The dollar was at its strongest against the euro in October 2000**, when it bought 1.17 euros, and at its weakest in July 2008, when it bought 0.63.
+- **The rupee has slid for half a century.** A dollar bought about 7 rupees in June 1973 and 96 in July 2026, the most so far.
+- **The Swiss franc has done the opposite.** A dollar bought 4.31 francs in January 1971 and 0.77 in February 2026, the least so far.
+
+These are monthly averages, as of November 2026. For the euro against other currencies, see [euro exchange rates](https://datahub.io/core/euro-exchange-rates).
+
 ## Data
 
 - `data/daily.csv`: daily observations.
