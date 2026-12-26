@@ -166,7 +166,11 @@
           "x": {
             "field": "Date",
             "type": "temporal",
-            "title": "Month"
+            "title": null,
+            "axis": {
+              "format": "%Y",
+              "tickCount": 6
+            }
           },
           "y": {
             "field": "Exchange rate",
