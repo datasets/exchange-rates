@@ -25,7 +25,7 @@ from country_codes import country_codes, h10_series, inverse
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT_DIR / "data"
-H10_URL = "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H10&filetype=zip"
+H10_URL = "https://www.federalreserve.gov/releases/h10/data/FRB_h10_xml.zip"
 UA = "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)"
 HEADER = ["Date", "Country", "Exchange rate"]
 

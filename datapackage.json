@@ -125,7 +125,7 @@
     {
       "name": "Federal Reserve Board",
       "title": "Foreign Exchange Rates (H.10), Data Download Program",
-      "path": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H10&filetype=zip"
+      "path": "https://www.federalreserve.gov/releases/h10/data/FRB_h10_xml.zip"
     },
     {
       "name": "federal-reserve-bank-st-louis",
